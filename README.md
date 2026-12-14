@@ -2,7 +2,7 @@
 
 Computer Vision for Developers - SDAIA Academy (instructor: Musa Ibn Rashid)
 
-**Team:** *Faten Alshabanat (optional)*
+**Team:** *Faten Alshabanat* 
 
 ## Project
 
@@ -30,7 +30,11 @@ All numbers below come from running `project.ipynb`. Replace the placeholders wi
 
 **Training curves** (train and validation loss and accuracy per epoch):
 
+
+
 !\[curves](curves.png)
+
+
 
 **Before vs after training** (same test set, same metrics, macro-averaged precision / recall / F1):
 
@@ -43,11 +47,15 @@ The same table is saved by the notebook as `results.csv`.
 
 **Confusion matrix after training:**
 
+
+
 !\[confusion matrix](confusion\_matrix.png)
+
+
 
 **What changed and why:** *Before training, the model scored 6.3% accuracy on the test set, close to chance (8.3%). After 6 epochs of transfer learning, accuracy rose to about 96% (macro F1 about 0.95). Validation loss stopped improving after epoch 2, which suggests mild overfitting. Plastic, white-glass and metal were the weakest classes (F1 about 0.91-0.93). Next, we would try stronger augmentation and class weights.*
 
 ## How to run
 
-Open `project.ipynb` in Google Colab, set the runtime to GPU (Runtime -> Change runtime type -> T4 GPU), and choose **Run all**. If Kaggle asks you to log in, add `KAGGLE\\\\\\\_USERNAME` and `KAGGLE\\\\\\\_KEY` to Colab Secrets (the key icon in the left bar).
+Open `project.ipynb` in Google Colab, set the runtime to GPU (Runtime -> Change runtime type -> T4 GPU), and choose **Run all**. If Kaggle asks you to log in, add `KAGGLE\\\\\\\\\\\\\\\_USERNAME` and `KAGGLE\\\\\\\\\\\\\\\_KEY` to Colab Secrets (the key icon in the left bar).
 
