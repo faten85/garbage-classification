@@ -1,7 +1,7 @@
 # Garbage Classification with Transfer Learning
 
 Computer Vision for Developers - SDAIA Academy (instructor: Musa Ibn Rashid)
-
+https://github.com/SDAIAAcademy
 **Team:** Faten Alshabanat
 
 ## Project
